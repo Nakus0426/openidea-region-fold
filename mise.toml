@@ -1,0 +1,12 @@
+[tools]
+rust = { version = "stable", mr_boxington = true, targets = ["wasm32-wasip2"], profile = "minimal" }
+"mr-boxington" = "latest"
+
+[env]
+MBX_LOG = "error,portable_pty=off"
+
+[tasks.test]
+run = "cargo test"
+
+[tasks.build-wasm]
+run = "cargo build --release --target wasm32-wasip2"

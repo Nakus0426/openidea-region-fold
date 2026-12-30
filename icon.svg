@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.48" r="0.72">
+      <stop offset="0" stop-color="#171b2e"/>
+      <stop offset="1" stop-color="#0b0d15"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#25b5fa"/>
+      <stop offset="0.45" stop-color="#4a86f7"/>
+      <stop offset="0.8" stop-color="#8a4ef7"/>
+      <stop offset="1" stop-color="#a65cf5"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#273659"/>
+      <stop offset="1" stop-color="#1b2540"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8498d0"/>
+      <stop offset="1" stop-color="#5b70a8"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#edf0fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#bg)"/>
+  <rect x="19.4" y="26.6" width="33" height="4.9" rx="2.45" fill="url(#barGrad)"/>
+  <rect x="19.4" y="36.2" width="24.6" height="4.9" rx="2.45" fill="url(#barGrad)"/>
+  <rect x="78.5" y="36.2" width="26.4" height="4.9" rx="2.45" fill="url(#barGrad)"/>
+  <rect x="19.4" y="82" width="30.5" height="4.9" rx="2.45" fill="url(#barGrad)"/>
+  <rect x="78.5" y="82" width="26.4" height="4.9" rx="2.45" fill="url(#barGrad)"/>
+  <rect x="19.4" y="91.6" width="25.6" height="4.9" rx="2.45" fill="url(#barGrad)"/>
+  <path d="M64 26 L74.6 36.1 L67.4 36.1 L67.4 45.9 L60.6 45.9 L60.6 36.1 L53.4 36.1 Z" fill="url(#arrowGrad)" stroke="url(#arrowGrad)" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M60.6 78.6 L67.4 78.6 L67.4 88.1 L74.6 88.1 L64 99.4 L53.4 88.1 L60.6 88.1 Z" fill="url(#arrowGrad)" stroke="url(#arrowGrad)" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="17.9" y="47.4" width="92.4" height="29.6" rx="6.2" fill="url(#frameGrad)"/>
+  <rect x="21.3" y="50.8" width="85.6" height="22.8" rx="3" fill="url(#panelGrad)"/>
+  <path d="M28.1 59.4 L36.4 59.4 L32.25 65.2 Z" fill="#f5f7ff" stroke="#f5f7ff" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="43.9" y="55.5" width="49.3" height="4.4" rx="2.2" fill="url(#barGrad)"/>
+  <rect x="43.9" y="63.9" width="34" height="4.4" rx="2.2" fill="url(#barGrad)"/>
+</svg>

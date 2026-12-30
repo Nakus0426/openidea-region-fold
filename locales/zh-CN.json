@@ -1,0 +1,9 @@
+{
+  "Fold or unfold all custom region comments in the active editor.": "在当前编辑器中折叠或展开所有自定义 Region 注释区域。",
+  "Region: Fold All Regions": "Region: 折叠所有区域",
+  "Region: Unfold All Regions": "Region: 展开所有区域",
+  "Folding": "折叠",
+  "Region": "区域",
+  "Reads the active editor's text and current selections to find region markers and restore your caret afterwards.": "读取当前编辑器的文本与光标选区，用于定位 Region 标记并在操作后恢复光标位置。",
+  "Runs only OpenIDEA's built-in folding commands (code.foldSelection and code.unfold) on the located regions.": "只对定位到的 Region 区域调用 OpenIDEA 自带的折叠命令（code.foldSelection 和 code.unfold）。"
+}

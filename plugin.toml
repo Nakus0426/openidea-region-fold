@@ -1,0 +1,49 @@
+id = "nakus0426.region-fold"
+name = "Region Fold"
+version = "0.1.0"
+description = "Fold or unfold all custom region comments in the active editor."
+license = "MIT"
+homepage = "https://github.com/Nakus0426/openidea-region-fold"
+icon = "icon.svg"
+categories = ["tools"]
+engines.openidea = "^1.19"
+wasm = "dist/plugin.wasm"
+
+[capabilities]
+required = ["editor.read", "ide.commands"]
+
+[capabilities.reasons]
+"editor.read" = "Reads the active editor's text and current selections to find region markers and restore your caret afterwards."
+"ide.commands" = "Runs only OpenIDEA's built-in folding commands (code.foldSelection and code.unfold) on the located regions."
+
+[[contributes.commands]]
+id = "fold-all-regions"
+title = "Region: Fold All Regions"
+category = "Folding"
+when = "editorTextFocus || textEditorActive && popupOpen && !toolWindowFocus && !suspendEditorKeys && !embeddedEditorFocus"
+
+[[contributes.commands]]
+id = "unfold-all-regions"
+title = "Region: Unfold All Regions"
+category = "Folding"
+when = "editorTextFocus || textEditorActive && popupOpen && !toolWindowFocus && !suspendEditorKeys && !embeddedEditorFocus"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "fold-all-regions"
+submenu = "Region"
+when = "editorTextFocus || textEditorActive && popupOpen && !toolWindowFocus && !suspendEditorKeys && !embeddedEditorFocus"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "unfold-all-regions"
+submenu = "Region"
+when = "editorTextFocus || textEditorActive && popupOpen && !toolWindowFocus && !suspendEditorKeys && !embeddedEditorFocus"
+
+[[contributes.menus]]
+menu = "tools"
+command = "fold-all-regions"
+
+[[contributes.menus]]
+menu = "tools"
+command = "unfold-all-regions"
